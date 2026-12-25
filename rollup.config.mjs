@@ -46,7 +46,6 @@ export default [
           declaration: false,
           outDir: 'dist',
           module: 'esnext',
-          target: 'esnext',
         },
       }),
       babel({
